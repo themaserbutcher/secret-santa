@@ -29,7 +29,7 @@ input{border:3px solid var(--ink);background:#fff;color:var(--ink);text-align:ce
 input::placeholder{color:#8f6a6f}
 #err{color:var(--red);margin:12px 0 0;min-height:1.5em}
 h2{font-size:30px;margin-bottom:8px}
-#who{font-size:84px;color:var(--red);margin:10px 0 14px;overflow-wrap:anywhere}
+#who{font-size:84px;color:var(--red);margin:10px 0 14px;white-space:nowrap}
 #out p{margin:0 0 14px}
 #hide{margin-top:8px}
 #out:focus{outline:0}
@@ -63,7 +63,7 @@ h2{font-size:30px;margin-bottom:8px}
 {
 // Each match is AES-GCM encrypted with a key derived from that person's code.
 // The codes are not in this page.
-const D={"salt":"eW61pegQfMK53p7rOQi1Kg==","it":600000,"rows":[["YILLiCB6yhtkWUCd","OSiTwLbc7rNDarlSW4IbOSIY8+uOvlSlwEbHYCF3ESZoYTvK2QEI/mpwbTWeARwE7mDW3W9YFfg="],["a+i33zF1n8nL6lSm","/nvXs0OFEw3DN5r2pniaGu3OWV+N/I09kBYL4EFhBgUULHsLKtU1rYbA41A+MuXVjfslv7SFBj8="],["6d61HTvCb7qCEL1A","r4VhPzeTnltZYSHqn/KXfVfySQ7sTXjRm4H7SvP54ScwPxWwPFfw1S0gDqeV4oP9RsLsyUTMs1c="],["vv1RxxUy9HtcdDMt","bpuMzB2boBHvSjqDQD7HOXxvLiROzH5GnBZVDVJ5hJ5UzX1DaQ2kI9CMF4SG7ma1iCG5ELvPqPU="],["PvkUF3MKPnvVXlN4","gp3SoAo/0A9WBFVwNVQPTyhJTJ74D12Dh8w7exwa9UQkALyNrbvNW89c+H85FD6QYU8yp4F8N9A="],["mJx74rMXGcY6Jr0u","qKuzFy6H39+eZNJ/edv/a1PDATNCN+V4J7Xms0WkQaCZSW4mw/Q2hBeHQjz9BxOywbHRJUEcUxw="],["NLfo4chVDQRQE38a","/xgDpaiVu3dZfBnAJ1UEad6aolYb6HZ+oL3iap4rR1m8ayHgMeW2Y7gI5/t9mkAiHAQbuggXAL8="],["otIAujRczbRp+o1r","cx3rSA/k4VEcBsPxGiiSfxzy+N3Cg52A8wEQIHQ75aiq9RgMcN+HZ/vFoAyyRWBRjZZUOJ09Tss="],["IwLGVUe/0bwlWevf","dCUqzG7MqVASKajMMGswL7R3ex88reKkA2wWsIKNip4/NRPS7TFP3WmvW4cQbi54pvL78HJLuo4="],["wzns//DHhX16rXhi","+ITFDW+mg3BbM0F2A8d4XpSSDwP1zUlVzDhYl0iHAhRuWZMbNitaOda7n5ro94GGW481f/KWYuM="],["JM5oDdvuZ0EgPKwx","tmAhA21eflr1RNJnbW4oI06Q4Kb6+hl/5N0HwKkZcB1bYPYbJihSqRcCGODqAoq7rj0LVHe9/Bc="]]};
+const D={"salt":"Vv/JIpA1vLe7hDZOZ6D1hA==","it":600000,"rows":[["S8Fnr6dH+E6fu4tN","1nbV26VC0HR34scZgmXd/VvvSm96V4MWcgHE0MhI8fWBpRt3m6lZHkmPTn1KYPzEIcZNNvY6mUo="],["VE/SjNdho3RcMHXD","4tSwoOTVBsezDAC90+I44SXk/beYvKvdggcH9MVYxC0tnomU2c4WIbPtTW3+rGmX6V1Bqw+2Tu8="],["lxtYrRtR5yCMSdJK","Bvl0Idi458Qvf87nYzUCqCj0odXFD8nuK7If6U/US8LclbEwGNGBw5IfwcgqemVbuC1ch0WyblQ="],["uTJvLbPy6Nb4NEJY","M7ZCGikqvXZ4Hu4L6uuaztSaAHrP/MgeymgKVbq4dxUKEJmoEHCHqGPx1gRTbkyo8miSycPPROg="],["pMdILSoXIZKRMC6z","3AcWIDgm72TY2MK2TZA4tZYbgwf5JIdZWW04rywe+jgh9IMj83xpXymFfgDp95e+TH/07drSIpU="],["sCa0xVQp8EdzSb39","U7RxIeredY61GlB2Wtpz0X08cJOf1b4Mu1yxKZ8cUYTUXKR6ZcZZlmJhL89W6c99FE1v6wBAerw="],["KL4idkvpxSyLwOJk","Po8aoG9//OjwlLH9kVpXkHirZyNwbWZv1cL9zSkmDtLTBmHLgfIKC6eT1i47RNfKGT4yPVtI49E="],["hjOSq3iEC9S8NamS","c0e50gMlRwAljs2LCpw7+Lj9oXWBmouOXurnoIBPWUTDhbCJAWzxBLIv0pIWrTtJCF5WUKmmxGg="],["52/DO9YAsRTF2Ips","pOvno3BR+GnNw6ah2KmkAw6uhm9YnnRg6rtPOK66SfE/1IIzwejxjqW8H0QTMcAa+yIjJWYlRds="],["NYa0P44Qsv3tnONg","Ge0VDwsW9Ol/c1t36eaVmw6nvOPVNfSyg7V3WnF/wHBpzJJcpAXrhfRa1uxuOGEBgaNn862YjFU="],["vUXBzePAHY7oSnle","xvJQ4yKnU6CI3jHZSVAWa4C/kl9a+WYMLJ9mUgTrhynBfait2y8VBj/q+8IGbsvnl88FsYOeGJ4="]]};
 const $=i=>document.getElementById(i),u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const find=async code=>{
   const m=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
@@ -71,6 +71,9 @@ const find=async code=>{
   for(const [iv,c] of D.rows)try{return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:u(iv)},k,u(c))))}catch{}
   return null;
 };
+// Shrink long names until they fit the tag.
+const fit=()=>{const w=$('who');let s=84;w.style.fontSize=s+'px';while(w.scrollWidth>w.clientWidth&&s>20)w.style.fontSize=--s+'px'};
+addEventListener('resize',fit);document.fonts?.ready.then(fit);
 $('f').onsubmit=async e=>{
   e.preventDefault();
   const code=$('code').value.toUpperCase().replace(/[^A-Z0-9]/g,'');
@@ -82,7 +85,7 @@ $('f').onsubmit=async e=>{
     const r=await find(code);
     if(!r){$('err').textContent='That code doesn’t match. Check it and try again.';$('code').select();return}
     $('hi').textContent='Hi '+r.n+'!!';$('who').textContent=r.r;
-    $('code').value='';$('f').hidden=true;$('out').hidden=false;$('out').focus();
+    $('code').value='';$('f').hidden=true;$('out').hidden=false;fit();$('out').focus();
   }catch{$('err').textContent='Something went wrong. Reload and try again.'}
   finally{$('go').disabled=false;$('go').textContent='Show my match'}
 };
